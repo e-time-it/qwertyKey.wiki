@@ -91,7 +91,7 @@ string user_id
 string public_key     mandatory, public_key, NOT encrypted
 </pre>
 
-#error codes
+## error codes
 <pre>
 500
 400     1000 unknown error
@@ -145,5 +145,3 @@ string password         mandatory, password to connect to webSite
 <pre>
 boolean new_password_created
 </pre>
-
-
