@@ -1,6 +1,6 @@
 # User create-new-group
 
-* Alice click on the button to create a new group
+* Alice clicks on the button to create a new group
 * The system retrieves and show the page that contains 
     * input field for Name of a group
     * input field for Description of a group
@@ -10,4 +10,4 @@
 * Alice fills the fileds with the right information and then click on the Save button
 * The system saves all data into database
 * The system returns a feedback to Alice to say the operation was end fine
-* The system redirect to the private home page 
+* The system redirects to the private home page 
