@@ -7,4 +7,5 @@ Welcome to the qwertyKey wiki!
     * [User create new password](User-create-new-password)
     * [User password deletion](User-password-deletion)
     * [User create new group](User-create-new-group)
+    * [User share password](User-share-password)
 * [APIs](APIs)
