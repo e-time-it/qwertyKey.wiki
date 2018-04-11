@@ -4,7 +4,7 @@
 
 ## parameters
 <pre>
-string e-mail    mandatory, a valid e-mail address
+string e_mail    mandatory, a valid e-mail address
 </pre>
 
 ## error codes
