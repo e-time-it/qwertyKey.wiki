@@ -8,7 +8,7 @@ string user_id
 string public_key                mandatory, public_key, NOT encrypted
 string group_name                mandatory, name of the new group
 string group_description         description of the group
-List<string> members_user_ids      list of user ids that are members of the group
+string[] members_user_ids        list of user ids that are members of the group
 </pre>
 
 ## error codes
