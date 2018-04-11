@@ -111,7 +111,7 @@ boolean user_logged
 
 # Create new password API
 
-**`POST /api/newPassword`**
+**`POST /api/password`**
 
 ## parameters
 <pre>
