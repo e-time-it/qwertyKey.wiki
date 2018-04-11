@@ -3,7 +3,7 @@
 * Alice clicks on the button to insert a new password
 * If the private key is not yet decrypted
     * the system asks to Alice to insert the private key encryption password (PKEP);
-    * the system checks if the PKEP is correct and decrypt the private key;
+    * the system decrypt on the client side the PK with the PKEP;
 * The system retrieves and show the page that contains:
     * input field for Name 
     * input field for web site link
