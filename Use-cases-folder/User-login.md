@@ -7,4 +7,6 @@
     * button to login
 * Alice fill the fileds with her right e-mail and passowrd and then click on the login button
 * The system send e-mail and password to the server and do the check 
-* Therefore the check is positive the system retrieves and shows the private home page with the service functionalities 
+* Therefore if the check is positive:
+   * the system retrieves and shows the private home page with the service functionalities 
+   * the system retrieves the encrypted PK from the server 
