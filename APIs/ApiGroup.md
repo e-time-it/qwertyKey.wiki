@@ -1,16 +1,14 @@
 # Create new Group API
 
-**`POST /api/newGroup`**
+**`POST /api/group`**
 
 ## parameters
 <pre>
 string user_id                
 string public_key               mandatory, public_key, NOT encrypted
-string groupName                mandatory, name of the new group
-string groupDescription         description of the group
-string groupPermession          mandatory, permission of the group                                  on passwords(read only, read/write) 
-List<string> memberName         list of members that will be joins                                  at the group
-List<string> passwordOfGroup    list of passwords that members of                                   the groups can access
+string group_name                mandatory, name of the new group
+string group_description         description of the group
+List<string> members_user_ids         list of members that will be joins                                  at the group
 </pre>
 
 ## error codes
@@ -18,9 +16,10 @@ List<string> passwordOfGroup    list of passwords that members of               
 500
 400   1000 unknown error
       1020 empty user id
-      1021 invalid user_id
+      1021 invalid user id
       1033 empty name of the group
-      1034 empty permission of the group
+      1034 empty list of member user ids
+      1035 unknown member user id
 </pre>
 
 ## response
