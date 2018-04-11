@@ -1,3 +1,4 @@
+# User password deletion
 * Once Alice has entered in her qwertyKey private home page, the system retrieves the list of her passwords and some info related to the specific password (ie: for what the password is used);
 * Alice selects one or more password she wants to delete;
 * The system asks Alice if she is sure to remove the selected passwords, showing her two possibilities: cancel (to deny the operation); ok (to confirm the deletion of the selected password);

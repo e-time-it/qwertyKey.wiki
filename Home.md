@@ -9,3 +9,8 @@ Welcome to the qwertyKey wiki!
     * [User create new group](User-create-new-group)
     * [User share password](User-share-password)
 * [APIs](APIs)
+    * [Group](ApiGroup)
+    * [Invite](ApiInvite)
+    * [Key](ApiKey)
+    * [Passowrd](ApiPassword)
+    * [User](ApiUser)
