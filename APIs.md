@@ -4,7 +4,7 @@
 * [Group](ApiGroup)
 * [Invite](ApiInvite)
 * [Key](ApiKey)
-* [Passowrd](ApiPassword)
+* [Passoword](ApiPassword)
 * [User](ApiUser)
 
 
