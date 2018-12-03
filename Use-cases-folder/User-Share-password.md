@@ -4,7 +4,7 @@
 * The system retrieves and show the page that contains 
     * input field for Name or Email
 * Alice fills the fileds with the right information and then click on the search button
-* The system searchs and find an account with that informations
+* The system searches and find an account with that informations
 * The system returns an overview of account to Alice
 * Alice clicks button to share password
 * The system sends an email with the istructions to answers to Alice and see the password
