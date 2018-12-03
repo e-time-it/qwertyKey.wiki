@@ -12,5 +12,5 @@ Welcome to the qwertyKey wiki!
     * [Group](ApiGroup)
     * [Invite](ApiInvite)
     * [Key](ApiKey)
-    * [Passowrd](ApiPassword)
+    * [Password](ApiPassword)
     * [User](ApiUser)
